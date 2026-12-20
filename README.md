@@ -8,14 +8,14 @@
 
 <h3 align="center">A passionate Front-End / Web Developer from Bangladesh 🇧🇩</h3>
 
-<br/>
+## $ whoami
 
-<div align="center">
-   I’m currently working on <b>Client-side web projects & exploring 3D web (Three.js)</b>
-   I’m currently learning <b>Next.js, Three.js, advanced JS</b>  
+I build client-side web projects and explore 3D on the web with Three.js.
 
-   Ask me about **React, JavaScript, Tailwind CSS, Node.js, Firebase...** or open an issue in any of my repos  
-</div>
+- **Learning:** Next.js, Three.js and advanced JavaScript
+- **Ask me about:** React, JavaScript, Tailwind CSS, Node.js and Firebase
+
+## $ connect
 
 <div align="center"> 
   <a href="mailto:jubayerhossan.dev@gmail.com">
@@ -32,27 +32,20 @@
   </a>
 </div>
 
-<hr/>
+## $ tech-stack
 
-<h2 align="center">⚒️ Languages · Frameworks · Tools ⚒️</h2>
-<br/>
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,nodejs,express,firebase,git,vercel,netlify,threejs" />
 </div>
 
-<br/>
-<hr/>
+## $ contributions
 
 <div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
+
   <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/jubayer608/jubayer608/output/github-contribution-grid-snake.svg" />
 </div>
 
-<hr/>
-
-<h2 align="center">⚡ GitHub Stats ⚡</h2>
-<br/>
+## $ github-stats
 
 <div align="center">
   <!-- Streak Stats -->
@@ -67,10 +60,7 @@
   <img width="325" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jubayer608&layout=compact&theme=react&border_radius=10" alt="Top Languages"/>
 </div>
 
-<br/><br/>
-<hr/>
-
-## 📌 Pinned Projects
+## $ featured-projects
 
 
 [![Task-Coin Client](https://img.shields.io/badge/Task--Coin--Client-React-blue?style=for-the-badge&logo=react&logoColor=white)](https://github.com/jubayer608/task-coin-client-a12)  
